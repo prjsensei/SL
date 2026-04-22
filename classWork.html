@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<link rel="stylesheet" href="style.css">
+
+
+<body>
+    <div class="top"> 
+        <div class = "logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSOtp1_hIyGFregiLV8bLWnCkYdzzIJfx72A&s " alt = "logo">
+        </div>
+        <div class = "photo">
+            <img src="/Users/meenarathore/WebstormProjects/html/h-10-mega-boy-s-hostel-thanesar-kurukshetra-hostel-for-students-0sxupi0x6f.avif" alt = "photo">
+        </div>
+    </div>
+    <h1 class="Heading">H10 Visvesvaraya Bhawan</h1>
+    <h2 class="subHeading">Boys Hostel</h2>
+
+    <p>HOSTEL MANAGEMENT
+        The Hostel Management team includes Chief Warden (Hostels), Deputy Chief Warden(s),
+        Warden(s) and student members of MHMC of respective hostels. Hostel supervisors (HS) and
+        Assistant Hostel supervisors (AHS) assist the management team.
+        The Hostel Management team will be responsible for the proper functioning of the affairs of the
+        Hostels including day-to-day operations and administration of all hostels.
+        The students can approach any of the following officials for help, guidance and grievance
+        redressal. Representations to higher officers, if any, must be forwarded through proper channel.</p>
+    <ul>
+        <li>No light and water after 10 PM
+        <li>No Kettles, irons or any basic requirements allowed
+        <li>Food will be provided
+        <li>No Ragging
+    </ul>
+    <label for = "Name" >Enter Name</label>
+    <input type="text" name="Name">
+    <br><br>
+    <label for = "Roll" > Enter Roll No</label>
+    <input type="text" name="Roll No.">
+    <br><br>
+    <label for="Room">Select Room Type</label>
+    <input list="Room" id="Seating" name="Seating"/>
+    <datalist id="Room">
+        <option value="Single"></option>
+        <option value="Double"></option>
+        <option value="Triple"></option>
+      </datalist>
+      <br><br>
+    <button>Submit</button>
+
+    <br><br>
+
+    <img src="workplace.jpg" alt="Workplace" usemap="#workmap">
+
+    <map name="workmap">
+    <area shape="rect" coords="34,44,270,350" alt="Computer" href="computer.htm">
+    <area shape="rect" coords="290,172,333,250" alt="Phone" href="phone.htm">
+    <area shape="circle" coords="337,300,44" alt="Coffee" href="coffee.htm">
+    </map>
+
+    <br><br><br><br>
+
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3457.2608164337416!2d76.8149125757001!3d29.943175674974825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390e3f000d2a360d%3A0x272c8663fd524769!2shostel%2010!5e0!3m2!1sen!2sin!4v1776880654041!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <br><br><br><br>
+
+    <img src="your_image.jpg" alt="arrow" style="float:left; width:100px; height:auto; margin-left:10px;">
+    this paragraph has a floating image at the start...
+
+    <br><br><br><br><br><br>
+
+    <form>
+        <label for="StName"> Student Name : </label>
+        <input type="text" id="StName" name="StudentName"> <br> <br>
+        <label for="RollNo"> Enter Roll ID : </label>
+        <input type="text" id="RollNo" name="RollNo"> <br> <br>
+        <label for="hostelName"> Select Hostel :  </label>
+        <input list="hostel" id="Seating" name="Seating"/>
+        <datalist id="hostel">
+            <option value="H-10"></option>
+            <option value="H-6"></option>
+            <option value="H-7"></option>
+            <option value="H-8"></option>
+            <option value="H-9"></option>
+        </datalist>
+        <br><br>
+        <label for="leave"> Leave Date : </label>
+        <input type="date" id="leave" name="calendar-date" value="2026-01-29" min="2026-01-01" max="2026-12-31" />
+        <br><br>
+        <label for="arrival"> Arrive Date :  </label>
+        <input type="date" id="arrival" name="calendar-date" value="2026-01-29" min="2026-01-01" max="2026-12-31" />
+        <br><br>
+        <label for="purpose"> Leave Purpose : </label><br>
+        <input type="radio" id="purpose" name="Medical" value="Me">
+        <label for="purpose">Medical</label><br>
+        <input type="radio" id="purpose" name="Urgency" value="U">
+        <label for="time">Urgency</label><br>
+        <input type="radio" id="purpose" name="Marriage" value="Ma">
+        <label for="purpose">Marriage</label><br>
+        <input type="radio" id="purpose" name="Other" value="O">
+        <label for="purpose">Other</label><br>
+
+        <br><br>
+        <label for="reason"> Reason for Leave :  </label> <br>
+        <textarea id="reason" name="LeaveReason" rows="6" cols="50"></textarea>
+        <br><br>
+
+        <label for="reason"> Submit here :  </label> 
+        <button type="submit">Submit</button>
+
+        <button type="button" onclick="alert('Hello World!')"> Click here </button>
+
+        
+
+
+
+    </form>
+
+
+
+
+</body>
+</html>
